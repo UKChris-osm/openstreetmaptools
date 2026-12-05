@@ -9,7 +9,7 @@ permissions:
 jobs:
   fetch-nsi-logo-urls:
     name: Fetch NSI logo URLs
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     steps:
       - name: Checkout repository
