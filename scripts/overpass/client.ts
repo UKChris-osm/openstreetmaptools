@@ -82,7 +82,7 @@ async function queryServer(
       const message =
         error instanceof Error ? error.message : String(error);
 
-      throw new Error(`${server.name} request failed: ${message}`);
+      throw new Error(`${server.name} request failed: ${message}`, { cause: error });
     }
 
     if (!response.ok) {
